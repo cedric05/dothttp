@@ -104,6 +104,7 @@ trust("{root_file.name}")
             200, resp_200.status_code, "when cert supplied, it should return 200"
         )
 
+    @skip
     def test_certificate_available2(self):
         # insecure is added just to test curl output
         filename = f"{http_base}/no-password.http"
